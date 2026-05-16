@@ -50,13 +50,14 @@ const Hero = () => {
               </Button>
             </div>
 
-          <div className="flex gap-6 justify-center pt-8">
-            <a href="https://github.com/matthieugraziani" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors">
-              <Github className="h-6 w-6" />
-            </a>
-            <a href="https://www.linkedin.com/in/matthieu-graziani-4190b526b" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors">
-              <Linkedin className="h-6 w-6" />
-            </a>
+            <div className="flex gap-6 justify-center md:justify-start pt-4">
+              <a href="https://github.com/matthieugraziani" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors">
+                <Github className="h-6 w-6" />
+              </a>
+              <a href="https://www.linkedin.com/in/matthieu-graziani-4190b526b" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors">
+                <Linkedin className="h-6 w-6" />
+              </a>
+            </div>
           </div>
         </div>
       </div>
