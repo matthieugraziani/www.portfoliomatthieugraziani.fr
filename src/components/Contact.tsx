@@ -31,7 +31,7 @@ const Contact = () => {
             </a>
             
             <a 
-              href="https://www.linkedin.com/in/matthieu-graziani-4190b526b" target="_blank" rel="noopener noreferrer"
+              href="www.linkedin.com/in/matthieu-graziani-4190b526b" target="_blank" rel="noopener noreferrer"
               className="flex items-center gap-4 p-4 bg-muted/50 rounded-lg hover:bg-primary/10 hover:border-primary/20 border border-transparent transition-all"
             >
               <div className="p-3 bg-primary/10 rounded-lg">
