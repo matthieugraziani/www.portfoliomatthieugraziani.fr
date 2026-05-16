@@ -14,7 +14,7 @@ const Hero = () => {
       
       <div className="container mx-auto px-4 relative z-10">
         <div className="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-10 md:gap-14 animate-in fade-in slide-in-from-bottom-4 duration-1000">
-          <div className="relative w-56 h-56 md:w-72 md:h-72 lg:w-80 lg:h-80 flex-shrink-0">
+          <div className="relative w-56 h-56 md:w-72 md:h-72 lg:w-80 lg:h-80 flex-shrink-0 rounded-full overflow-hidden shadow-lg shadow-primary/20">
             <img
               src={avatar}
               alt="Photo de profil"
