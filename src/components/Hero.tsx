@@ -14,13 +14,13 @@ const Hero = () => {
       
       <div className="container mx-auto px-4 relative z-10">
         <div className="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-10 md:gap-14 animate-in fade-in slide-in-from-bottom-4 duration-1000">
-          <div className="relative w-56 h-56 md:w-72 md:h-72 lg:w-80 lg:h-80 flex-shrink-0">
+          <div className="relative w-56 h-56 md:w-72 md:h-72 lg:w-80 lg:h-80 flex-shrink-0 rounded-full overflow-hidden shadow-lg shadow-primary/20">
             <img
               src={avatar}
               alt="Photo de profil"
-              className="w-full h-full rounded-full object-cover border-4 border-primary/30 shadow-lg shadow-primary/20"
+              className="w-full h-full rounded-full object-cover scale-110 shadow-lg shadow-primary/20"
             />
-            <div className="absolute inset-0 rounded-full ring-2 ring-primary/50 ring-offset-2 ring-offset-background" />
+            <div className="absolute inset-0 rounded-full ring-2 ring-primary/50" />
           </div>
 
           <div className="flex-1 text-center md:text-left space-y-6">
