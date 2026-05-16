@@ -18,9 +18,9 @@ const Hero = () => {
             <img
               src={avatar}
               alt="Photo de profil"
-              className="w-full h-full rounded-full object-cover border-4 border-primary/30 shadow-lg shadow-primary/20"
+              className="w-full h-full rounded-full object-cover scale-110 shadow-lg shadow-primary/20"
             />
-            <div className="absolute inset-0 rounded-full ring-2 ring-primary/50 ring-offset-2 ring-offset-background" />
+            <div className="absolute inset-0 rounded-full ring-2 ring-primary/50" />
           </div>
 
           <div className="flex-1 text-center md:text-left space-y-6">
