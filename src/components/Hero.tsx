@@ -15,10 +15,12 @@ const Hero = () => {
       <div className="container mx-auto px-4 relative z-10">
         <div className="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-10 md:gap-14 animate-in fade-in slide-in-from-bottom-4 duration-1000">
           <div className="relative w-72 h-72 md:w-96 md:h-96 lg:w-[28rem] lg:h-[28rem] flex-shrink-0">
+            <div className="absolute inset-0 rounded-full bg-gradient-to-br from-primary/30 via-secondary/20 to-accent/30 blur-2xl" />
+            <div className="absolute inset-0 rounded-full bg-gradient-to-br from-primary/20 via-secondary/15 to-accent/20 border border-primary/20" />
             <img
               src={avatar}
               alt="Photo de profil"
-              className="w-full h-full object-contain drop-shadow-[0_10px_30px_hsl(var(--primary)/0.3)]"
+              className="relative w-full h-full object-contain drop-shadow-[0_10px_30px_hsl(var(--primary)/0.3)]"
             />
           </div>
 
