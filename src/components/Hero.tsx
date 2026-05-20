@@ -1,7 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { Github, Linkedin, Mail } from "lucide-react";
 import heroBg from "@/assets/hero-bg.jpg";
-import avatar from "@/assets/avatar.jpg";
+import avatar from "@/assets/avatar.png";
 
 const Hero = () => {
   return (
@@ -18,7 +18,7 @@ const Hero = () => {
             <img
               src={avatar}
               alt="Photo de profil"
-              className="w-full h-full rounded-full object-cover shadow-lg shadow-primary/20"
+              className="w-full h-full object-contain drop-shadow-[0_10px_30px_hsl(var(--primary)/0.3)]"
             />
           </div>
 
