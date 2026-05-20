@@ -20,7 +20,7 @@ const Hero = () => {
             <img
               src={avatar}
               alt="Photo de profil"
-              className="relative w-full h-full object-cover object-top scale-150 drop-shadow-[0_10px_30px_hsl(var(--primary)/0.3)]"
+              className="relative w-full h-full object-cover object-top scale-125 drop-shadow-[0_10px_30px_hsl(var(--primary)/0.3)]"
             />
           </div>
 
