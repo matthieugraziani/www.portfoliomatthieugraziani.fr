@@ -41,7 +41,7 @@ const Hero = () => {
 
             <div className="flex flex-wrap gap-4 justify-center md:justify-start pt-2">
               <Button variant="hero" size="lg" asChild>
-                <a href="mailto:matthieu.graziani007@gmail.com">
+                <a href="mailto:matthieu.graziani@gmail.com">
                   <Mail className="mr-2 h-5 w-5" />
                   Me contacter
                 </a>
