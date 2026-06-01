@@ -18,7 +18,7 @@ const Contact = () => {
         <Card className="p-8 bg-card border-border">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <a 
-              href="mailto:matthieu.graziani@gmail.com"
+              href="mailto:matthieu.graziani007@gmail.com"
               className="flex items-center gap-4 p-4 bg-muted/50 rounded-lg hover:bg-primary/10 hover:border-primary/20 border border-transparent transition-all"
             >
               <div className="p-3 bg-primary/10 rounded-lg">
@@ -26,7 +26,7 @@ const Contact = () => {
               </div>
               <div>
                 <div className="font-semibold">Email</div>
-                <div className="text-sm text-muted-foreground">matthieu.graziani@gmail.com</div>
+                <div className="text-sm text-muted-foreground">matthieu.graziani007@gmail.com</div>
               </div>
             </a>
             
