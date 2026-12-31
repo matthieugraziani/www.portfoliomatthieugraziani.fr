@@ -11,10 +11,10 @@ const Index = () => {
       <Skills />
       <Projects />
       <Contact />
-      
+
       <footer className="py-8 px-4 border-t border-border">
         <div className="container mx-auto text-center text-muted-foreground">
-          <p className="mb-3">© 2002 Portfolio Data Scientist & Développeur IA. Tous droits réservés.</p>
+          <p className="mb-3">© {new Date().getFullYear()} Matthieu Graziani. Tous droits réservés.</p>
           <div className="flex flex-wrap justify-center gap-4 text-sm">
             <Link to="/politique-de-confidentialite" className="hover:text-foreground transition-colors underline underline-offset-2">
               Politique de confidentialité
