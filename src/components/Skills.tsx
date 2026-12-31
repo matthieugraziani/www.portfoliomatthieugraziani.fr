@@ -1,80 +1,48 @@
-import { Card } from "@/components/ui/card";
-import { Brain, Code, Database, LineChart, Network, Cpu } from "lucide-react";
-
 const skills = [
   {
-    icon: Brain,
-    title: "Machine Learning & IA",
-    items: ["Scikit-learn", "PyTorch", "SegResNet", "Model Evaluation"],
+    title: "Apprentissage automatique",
+    items: ["Scikit-learn", "TensorFlow", "PyTorch", "XGBoost", "SegResNet", "Évaluation des modèles"],
   },
   {
-    icon: Network,
-    title: "Deep Learning & Vision",
-    items: ["MONAI", "CNN", "3D Medical Imaging", "OpenCV"],
+    title: "Apprentissage profond",
+    items: ["Réseaux de neurones", "CNN", "RNN/LSTM", "Transformeurs", "MONAI", "Imagerie médicale 3D"],
   },
   {
-    icon: Code,
-    title: "Développement",
-    items: ["Python", "CLI Tools", "TypeScript", "Streamlit"],
+    title: "Programmation",
+    items: ["Python", "R", "SQL", "JavaScript/TypeScript", "Outils en ligne de commande", "Streamlit"],
   },
   {
-    icon: Database,
-    title: "Data Engineering",
-    items: ["Pandas", "NumPy", "ETL", "SQLite", "SQL"],
+    title: "Ingénierie des données",
+    items: ["Pandas", "NumPy", "Apache Spark", "Pipelines ETL", "SQLite"],
   },
   {
-    icon: LineChart,
-    title: "Analyse & Visualisation",
-    items: ["Data Analysis", "Plotly", "Dashboards", "Benchmarking"],
+    title: "Visualisation",
+    items: ["Matplotlib", "Plotly", "Seaborn", "Power BI", "Analyse des données", "Tableaux de bord", "Comparaison de performances"],
   },
   {
-    icon: Cpu,
-    title: "Software Engineering",
+    title: "Traitement du langage & vision",
+    items: ["NLTK", "spaCy", "OpenCV", "Hugging Face"],
+  },
+  {
+    title: "Ingénierie logicielle",
     items: ["Git", "Docker", "GitHub Actions", "Ruff", "Pytest", "CI/CD"],
   },
 ];
 
 const Skills = () => {
   return (
-    <section className="py-20 px-4">
-      <div className="container mx-auto max-w-6xl">
-        <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold mb-4">
-            Compétences <span className="bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">techniques</span>
-          </h2>
-          <p className="text-muted-foreground text-lg">
-            Technologies et méthodes mobilisées dans mes projets personnels et prototypes
-          </p>
-        </div>
-
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {skills.map((skill) => (
-            <Card
-              key={skill.title}
-              className="p-6 bg-card border-border hover:border-primary/50 transition-all duration-300 hover:shadow-lg hover:shadow-primary/10"
-            >
-              <div className="flex items-start gap-4">
-                <div className="p-3 bg-primary/10 rounded-lg">
-                  <skill.icon className="h-6 w-6 text-primary" />
-                </div>
-                <div className="flex-1">
-                  <h3 className="font-semibold text-lg mb-3">{skill.title}</h3>
-                  <div className="flex flex-wrap gap-2">
-                    {skill.items.map((item) => (
-                      <span
-                        key={item}
-                        className="text-sm px-3 py-1 bg-muted rounded-full text-muted-foreground"
-                      >
-                        {item}
-                      </span>
-                    ))}
-                  </div>
-                </div>
-              </div>
-            </Card>
-          ))}
-        </div>
-      </div>
+    <section id="skills" aria-labelledby="skills-title" className="page-width section-space border-b border-border">
+      <p className="section-label mb-3">Outils & disciplines</p>
+      <h2 id="skills-title" className="section-title">Compétences</h2>
+      <p className="mt-4 max-w-[65ch] text-muted-foreground">Technologies et méthodes mobilisées dans mes projets personnels et prototypes.</p>
+      <dl className="mt-8 grid gap-x-12 sm:grid-cols-2">
+        {skills.map((skill) => (
+          <div key={skill.title} className="border-t border-border py-5">
+            <dt className="font-medium">{skill.title}</dt>
+            <dd className="mt-2 max-w-[65ch] text-sm leading-relaxed text-muted-foreground">{skill.items.join(" · ")}</dd>
+          </div>
+        ))}
+      </dl>
     </section>
   );
 };

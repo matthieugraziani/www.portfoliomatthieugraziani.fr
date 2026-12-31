@@ -2,84 +2,49 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
-All colors MUST be HSL.
-*/
-
 @layer base {
   :root {
-    --background: 220 25% 6%;
-    --foreground: 210 40% 98%;
-
-    --card: 220 20% 10%;
-    --card-foreground: 210 40% 98%;
-
-    --popover: 220 20% 10%;
-    --popover-foreground: 210 40% 98%;
-
-    --primary: 217 91% 60%;
-    --primary-foreground: 220 25% 6%;
-
-    --secondary: 262 83% 58%;
-    --secondary-foreground: 210 40% 98%;
-
-    --muted: 220 15% 20%;
-    --muted-foreground: 215 20% 65%;
-
-    --accent: 180 100% 50%;
-    --accent-foreground: 220 25% 6%;
-
-    --destructive: 0 84% 60%;
-    --destructive-foreground: 210 40% 98%;
-
-    --border: 220 15% 20%;
-    --input: 220 15% 20%;
-    --ring: 217 91% 60%;
-
-    --radius: 0.75rem;
-
-    --gradient-primary: linear-gradient(135deg, hsl(217 91% 60%), hsl(262 83% 58%));
-    --gradient-accent: linear-gradient(135deg, hsl(262 83% 58%), hsl(180 100% 50%));
-    --gradient-hero: linear-gradient(180deg, hsl(220 25% 6%), hsl(220 20% 10%));
+    color-scheme: light;
+    --background: 200 23.0769% 97.451%;
+    --foreground: 207.6923 39.3939% 12.9412%;
+    --card: var(--background);
+    --card-foreground: var(--foreground);
+    --popover: var(--background);
+    --popover-foreground: var(--foreground);
+    --primary: 193.8 76.9231% 25.4902%;
+    --primary-foreground: var(--background);
+    --secondary: var(--background);
+    --secondary-foreground: var(--foreground);
+    --muted: 203.0769 20% 87.2549%;
+    --muted-foreground: 206.8966 13.7441% 41.3725%;
+    --accent: var(--primary);
+    --accent-foreground: var(--background);
+    --destructive: var(--primary);
+    --destructive-foreground: var(--background);
+    --border: 203.0769 20% 87.2549%;
+    --input: var(--border);
+    --ring: var(--primary);
+    --radius: 0.25rem;
   }
 
-  .dark {
-    --background: 220 25% 6%;
-    --foreground: 210 40% 98%;
-
-    --card: 220 20% 10%;
-    --card-foreground: 210 40% 98%;
-
-    --popover: 220 20% 10%;
-    --popover-foreground: 210 40% 98%;
-
-    --primary: 217 91% 60%;
-    --primary-foreground: 220 25% 6%;
-
-    --secondary: 262 83% 58%;
-    --secondary-foreground: 210 40% 98%;
-
-    --muted: 220 15% 20%;
-    --muted-foreground: 215 20% 65%;
-
-    --accent: 180 100% 50%;
-    --accent-foreground: 220 25% 6%;
-
-    --destructive: 0 62% 30%;
-    --destructive-foreground: 210 40% 98%;
-
-    --border: 220 15% 20%;
-    --input: 220 15% 20%;
-    --ring: 217 91% 60%;
+  * { @apply border-border; }
+  html { scroll-padding-top: 2rem; }
+  body { @apply bg-background font-sans text-foreground antialiased; }
+  h1, h2, h3, h4 {
+    font-family: "Source Serif 4", serif;
+    font-weight: 400;
   }
+  p { max-width: 75ch; }
+  :focus-visible { outline: 2px solid hsl(var(--ring)); outline-offset: 4px; }
+  ::selection { background: hsl(var(--primary)); color: hsl(var(--primary-foreground)); }
+  section[id] { scroll-margin-top: 2rem; }
 }
 
-@layer base {
-  * {
-    @apply border-border;
-  }
-
-  body {
-    @apply bg-background text-foreground;
-  }
+@layer components {
+  .page-width { @apply mx-auto w-[calc(100%-3rem)] max-w-[1080px] sm:w-[calc(100%-5rem)]; }
+  .section-space { @apply py-14 md:py-20; }
+  .section-label { @apply text-xs font-medium uppercase tracking-[0.16em] text-primary; }
+  .section-title { @apply text-4xl leading-tight tracking-tight md:text-5xl; }
+  .social-link { @apply inline-flex items-center gap-2 text-primary underline-offset-4 hover:underline; }
+  .text-link { @apply text-primary underline decoration-primary/40 underline-offset-4 hover:decoration-primary; }
 }
